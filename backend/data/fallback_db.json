@@ -1,0 +1,2741 @@
+{
+  "users": [
+    {
+      "_id": "6a26ce9b500f57df99134197",
+      "name": "rayen",
+      "engineerId": "12345677",
+      "email": "rayen.9b@gmail.com",
+      "password": "$2a$10$WpYYmwu/Ng92uNfnsTkapuXKb4QypFJjiPl/8.ipVcaIC.akz.AQO",
+      "role": "Admin",
+      "createdAt": "2026-06-08T14:15:55.755Z"
+    }
+  ],
+  "simulations": [
+    {
+      "_id": "6a26cd9cf26770e5daf22b39",
+      "flowRate": 3.575,
+      "pressureInlet": 2,
+      "pressureOutlet": 1.35,
+      "deltaP": 0.65,
+      "cloggingIndex": 100,
+      "filterStatus": "Critical",
+      "waterQuality": {
+        "mes": 14.399999999999999,
+        "dco": 117.2,
+        "dbo5": 27.659999999999997,
+        "turbidity": 7.199999999999999
+      },
+      "uvPerformance": {
+        "intensity": 63.83892204070616,
+        "lampLifetime": 11800,
+        "temperature": 18.691819418882698,
+        "efficiency": 99.99920189106784,
+        "logReduction": 5.097937828693193
+      },
+      "date": "2026-06-08T14:11:40.331Z"
+    }
+  ],
+  "maintenances": [],
+  "alarms": [
+    {
+      "_id": "6a26bc570a7f94648c717d73",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:57:59.091Z"
+    },
+    {
+      "_id": "6a26bc570a7f94648c717d74",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:57:59.093Z"
+    },
+    {
+      "_id": "6a26bc76db4b8a62e0cfb4ab",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:58:30.859Z"
+    },
+    {
+      "_id": "6a26bc76db4b8a62e0cfb4ac",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:58:30.861Z"
+    },
+    {
+      "_id": "6a26bc96b30a0c24037c243e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:59:02.690Z"
+    },
+    {
+      "_id": "6a26bc96b30a0c24037c243f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:59:02.691Z"
+    },
+    {
+      "_id": "6a26bcb6d0cbcfd5f60c8768",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:59:34.442Z"
+    },
+    {
+      "_id": "6a26bcb6d0cbcfd5f60c8769",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T12:59:34.446Z"
+    },
+    {
+      "_id": "6a26bcd64274a01c8f33f8a7",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:00:06.273Z"
+    },
+    {
+      "_id": "6a26bcd64274a01c8f33f8a8",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:00:06.274Z"
+    },
+    {
+      "_id": "6a26bcf621607ad2381a557f",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:00:38.018Z"
+    },
+    {
+      "_id": "6a26bcf621607ad2381a5580",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:00:38.021Z"
+    },
+    {
+      "_id": "6a26bd15fe452e2083df3295",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:01:09.805Z"
+    },
+    {
+      "_id": "6a26bd15fe452e2083df3296",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:01:09.807Z"
+    },
+    {
+      "_id": "6a26bd3534b3bb8dd9cd74ec",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:01:41.580Z"
+    },
+    {
+      "_id": "6a26bd3534b3bb8dd9cd74ed",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:01:41.581Z"
+    },
+    {
+      "_id": "6a26bd55516d71518bf7428e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:02:13.404Z"
+    },
+    {
+      "_id": "6a26bd55516d71518bf7428f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:02:13.406Z"
+    },
+    {
+      "_id": "6a26bd753b7a29299e42b5f6",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:02:45.174Z"
+    },
+    {
+      "_id": "6a26bd753b7a29299e42b5f7",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:02:45.175Z"
+    },
+    {
+      "_id": "6a26bd95cb857bec10733261",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:03:17.002Z"
+    },
+    {
+      "_id": "6a26bd95cb857bec10733262",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:03:17.004Z"
+    },
+    {
+      "_id": "6a26bdb54216e01de18e9ca4",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:03:49.562Z"
+    },
+    {
+      "_id": "6a26bdb54216e01de18e9ca5",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:03:49.563Z"
+    },
+    {
+      "_id": "6a26bdd5feb2f242b4ca27f1",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:04:21.393Z"
+    },
+    {
+      "_id": "6a26bdd5feb2f242b4ca27f2",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:04:21.394Z"
+    },
+    {
+      "_id": "6a26bdf5b9c649037b363a8a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:04:53.175Z"
+    },
+    {
+      "_id": "6a26bdf5b9c649037b363a8b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:04:53.177Z"
+    },
+    {
+      "_id": "6a26be14670e2784fdff13dc",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:05:24.956Z"
+    },
+    {
+      "_id": "6a26be14670e2784fdff13dd",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:05:24.958Z"
+    },
+    {
+      "_id": "6a26be341c7f881d71e669e2",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:05:56.731Z"
+    },
+    {
+      "_id": "6a26be341c7f881d71e669e3",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:05:56.733Z"
+    },
+    {
+      "_id": "6a26be54b052ca8628a48165",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:06:28.551Z"
+    },
+    {
+      "_id": "6a26be54b052ca8628a48166",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:06:28.553Z"
+    },
+    {
+      "_id": "6a26be74655f8e650a4b9ea6",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:07:00.330Z"
+    },
+    {
+      "_id": "6a26be74655f8e650a4b9ea7",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:07:00.331Z"
+    },
+    {
+      "_id": "6a26be941d8622f26c7cc98a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:07:32.169Z"
+    },
+    {
+      "_id": "6a26be941d8622f26c7cc98b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:07:32.171Z"
+    },
+    {
+      "_id": "6a26beb3abfd6929d56c9bbb",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:08:03.949Z"
+    },
+    {
+      "_id": "6a26beb3abfd6929d56c9bbc",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:08:03.951Z"
+    },
+    {
+      "_id": "6a26bed37051d07283e73f2e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:08:35.770Z"
+    },
+    {
+      "_id": "6a26bed37051d07283e73f2f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:08:35.772Z"
+    },
+    {
+      "_id": "6a26bef317599c6535e73a3f",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:09:07.556Z"
+    },
+    {
+      "_id": "6a26bef317599c6535e73a40",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:09:07.558Z"
+    },
+    {
+      "_id": "6a26bf13416dbd25ec736b4b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:09:39.323Z"
+    },
+    {
+      "_id": "6a26bf13416dbd25ec736b4c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:09:39.325Z"
+    },
+    {
+      "_id": "6a26bf33c3404d9a59001135",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:10:11.102Z"
+    },
+    {
+      "_id": "6a26bf33c3404d9a59001136",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:10:11.104Z"
+    },
+    {
+      "_id": "6a26bf52d884829efdebcdd6",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:10:42.854Z"
+    },
+    {
+      "_id": "6a26bf52d884829efdebcdd7",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:10:42.855Z"
+    },
+    {
+      "_id": "6a26bf7291b195517461f305",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:11:14.610Z"
+    },
+    {
+      "_id": "6a26bf7291b195517461f306",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:11:14.611Z"
+    },
+    {
+      "_id": "6a26bf92d6230f7aa379a899",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:11:46.380Z"
+    },
+    {
+      "_id": "6a26bf92d6230f7aa379a89a",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:11:46.381Z"
+    },
+    {
+      "_id": "6a26bfb25560fe3edaab0b83",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:12:18.151Z"
+    },
+    {
+      "_id": "6a26bfb25560fe3edaab0b84",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:12:18.153Z"
+    },
+    {
+      "_id": "6a26bfd19e47b0c18c9719c6",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:12:49.915Z"
+    },
+    {
+      "_id": "6a26bfd19e47b0c18c9719c7",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:12:49.917Z"
+    },
+    {
+      "_id": "6a26bff1ffadd4ed2e583525",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:13:21.703Z"
+    },
+    {
+      "_id": "6a26bff1ffadd4ed2e583526",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:13:21.704Z"
+    },
+    {
+      "_id": "6a26c011bb742865890928ce",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:13:53.491Z"
+    },
+    {
+      "_id": "6a26c011bb742865890928cf",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:13:53.492Z"
+    },
+    {
+      "_id": "6a26c031d2879d4bb5665b67",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:14:25.282Z"
+    },
+    {
+      "_id": "6a26c031d2879d4bb5665b68",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:14:25.284Z"
+    },
+    {
+      "_id": "6a26c051bb8fa8491d712dbe",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:14:57.039Z"
+    },
+    {
+      "_id": "6a26c051bb8fa8491d712dbf",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:14:57.041Z"
+    },
+    {
+      "_id": "6a26c070bda883f1813aa29c",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:15:28.818Z"
+    },
+    {
+      "_id": "6a26c070bda883f1813aa29d",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:15:28.819Z"
+    },
+    {
+      "_id": "6a26c090c49d7e1575573d7a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:16:00.587Z"
+    },
+    {
+      "_id": "6a26c090c49d7e1575573d7b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:16:00.588Z"
+    },
+    {
+      "_id": "6a26c0b0d77f48c5750887c4",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:16:32.397Z"
+    },
+    {
+      "_id": "6a26c0b0d77f48c5750887c5",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:16:32.399Z"
+    },
+    {
+      "_id": "6a26c0d0911f8979f8e6c1c0",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:17:04.186Z"
+    },
+    {
+      "_id": "6a26c0d0911f8979f8e6c1c1",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:17:04.187Z"
+    },
+    {
+      "_id": "6a26c0ef35ce107b18a33581",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:17:35.960Z"
+    },
+    {
+      "_id": "6a26c0ef35ce107b18a33582",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:17:35.962Z"
+    },
+    {
+      "_id": "6a26c10f30bf3b0fec3b2279",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:18:07.738Z"
+    },
+    {
+      "_id": "6a26c10f30bf3b0fec3b227a",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:18:07.740Z"
+    },
+    {
+      "_id": "6a26c12fd9a913e94394679e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:18:39.505Z"
+    },
+    {
+      "_id": "6a26c12fd9a913e94394679f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:18:39.507Z"
+    },
+    {
+      "_id": "6a26c14f079efecdcee82152",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:19:11.315Z"
+    },
+    {
+      "_id": "6a26c14f079efecdcee82153",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:19:11.316Z"
+    },
+    {
+      "_id": "6a26c16fab636473d10675dc",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:19:43.120Z"
+    },
+    {
+      "_id": "6a26c16fab636473d10675dd",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:19:43.122Z"
+    },
+    {
+      "_id": "6a26c18e088e33700bc0dff3",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:20:14.914Z"
+    },
+    {
+      "_id": "6a26c18e088e33700bc0dff4",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:20:14.915Z"
+    },
+    {
+      "_id": "6a26c1ae2aa706224ca33f23",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:20:46.677Z"
+    },
+    {
+      "_id": "6a26c1ae2aa706224ca33f24",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:20:46.678Z"
+    },
+    {
+      "_id": "6a26c1ce8935c2f9a4c2ec7a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:21:18.494Z"
+    },
+    {
+      "_id": "6a26c1ce8935c2f9a4c2ec7b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:21:18.496Z"
+    },
+    {
+      "_id": "6a26c1ee355602ee56eddb5d",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:21:50.289Z"
+    },
+    {
+      "_id": "6a26c1ee355602ee56eddb5e",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:21:50.290Z"
+    },
+    {
+      "_id": "6a26c20e9851701a9b68c85e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:22:22.058Z"
+    },
+    {
+      "_id": "6a26c20e9851701a9b68c85f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:22:22.059Z"
+    },
+    {
+      "_id": "6a26c22d2d26d6f123e82cce",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:22:53.873Z"
+    },
+    {
+      "_id": "6a26c22d2d26d6f123e82ccf",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:22:53.875Z"
+    },
+    {
+      "_id": "6a26c24d8ccd05bee4783716",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:23:25.653Z"
+    },
+    {
+      "_id": "6a26c24d8ccd05bee4783717",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:23:25.654Z"
+    },
+    {
+      "_id": "6a26c26d8b442fb3c37d3115",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:23:57.438Z"
+    },
+    {
+      "_id": "6a26c26d8b442fb3c37d3116",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:23:57.440Z"
+    },
+    {
+      "_id": "6a26c28db82ed67ac43dfba2",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:24:29.255Z"
+    },
+    {
+      "_id": "6a26c28db82ed67ac43dfba3",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:24:29.257Z"
+    },
+    {
+      "_id": "6a26c2ada22bee6d3fe37944",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:25:01.079Z"
+    },
+    {
+      "_id": "6a26c2ada22bee6d3fe37945",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:25:01.081Z"
+    },
+    {
+      "_id": "6a26c2ccf114b9c74f3a33f6",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:25:32.863Z"
+    },
+    {
+      "_id": "6a26c2ccf114b9c74f3a33f7",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:25:32.865Z"
+    },
+    {
+      "_id": "6a26c2ec68ded57e36337483",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:26:04.656Z"
+    },
+    {
+      "_id": "6a26c2ec68ded57e36337484",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:26:04.657Z"
+    },
+    {
+      "_id": "6a26c30c04840770751a113b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:26:36.457Z"
+    },
+    {
+      "_id": "6a26c30c04840770751a113c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:26:36.459Z"
+    },
+    {
+      "_id": "6a26c32c68b1fd862edecf37",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:27:08.273Z"
+    },
+    {
+      "_id": "6a26c32c68b1fd862edecf38",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:27:08.275Z"
+    },
+    {
+      "_id": "6a26c34c6bf236189424865b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:27:40.069Z"
+    },
+    {
+      "_id": "6a26c34c6bf236189424865c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:27:40.070Z"
+    },
+    {
+      "_id": "6a26c36b4ec3a7bbcc8cc82a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:28:11.893Z"
+    },
+    {
+      "_id": "6a26c36b4ec3a7bbcc8cc82b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:28:11.894Z"
+    },
+    {
+      "_id": "6a26c38b2a21f4df78ddab3f",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:28:43.672Z"
+    },
+    {
+      "_id": "6a26c38b2a21f4df78ddab40",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:28:43.674Z"
+    },
+    {
+      "_id": "6a26c3abef85275720ae35f9",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:29:15.462Z"
+    },
+    {
+      "_id": "6a26c3abef85275720ae35fa",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:29:15.463Z"
+    },
+    {
+      "_id": "6a26c3cb57ae8c0a0976ceb8",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:29:47.242Z"
+    },
+    {
+      "_id": "6a26c3cb57ae8c0a0976ceb9",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:29:47.243Z"
+    },
+    {
+      "_id": "6a26c3ea2f76a3bedf3270dd",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:30:18.979Z"
+    },
+    {
+      "_id": "6a26c3ea2f76a3bedf3270de",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:30:18.982Z"
+    },
+    {
+      "_id": "6a26c40adb8b7158bd1388f9",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:30:50.758Z"
+    },
+    {
+      "_id": "6a26c40adb8b7158bd1388fa",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:30:50.759Z"
+    },
+    {
+      "_id": "6a26c42a4b1d5c2042b7fad1",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:31:22.563Z"
+    },
+    {
+      "_id": "6a26c42a4b1d5c2042b7fad2",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:31:22.565Z"
+    },
+    {
+      "_id": "6a26c44ac863184cbfb1b4f0",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:31:54.334Z"
+    },
+    {
+      "_id": "6a26c44ac863184cbfb1b4f1",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:31:54.335Z"
+    },
+    {
+      "_id": "6a26c46abdb0fab4b7f96672",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:32:26.130Z"
+    },
+    {
+      "_id": "6a26c46abdb0fab4b7f96673",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:32:26.132Z"
+    },
+    {
+      "_id": "6a26c48ae6fd5e7f0f213fc1",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:32:58.001Z"
+    },
+    {
+      "_id": "6a26c48ae6fd5e7f0f213fc2",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:32:58.003Z"
+    },
+    {
+      "_id": "6a26c4a98a07a323c876edb0",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:33:29.776Z"
+    },
+    {
+      "_id": "6a26c4a98a07a323c876edb1",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:33:29.778Z"
+    },
+    {
+      "_id": "6a26c4c9f9bea9e2677742bd",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:34:01.553Z"
+    },
+    {
+      "_id": "6a26c4c9f9bea9e2677742be",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:34:01.555Z"
+    },
+    {
+      "_id": "6a26c4e919341a585c5cf97e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:34:33.350Z"
+    },
+    {
+      "_id": "6a26c4e919341a585c5cf97f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:34:33.351Z"
+    },
+    {
+      "_id": "6a26c5093e8757fe0d812236",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:35:05.101Z"
+    },
+    {
+      "_id": "6a26c5093e8757fe0d812237",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:35:05.102Z"
+    },
+    {
+      "_id": "6a26c528539050c9e4e43b75",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:35:36.836Z"
+    },
+    {
+      "_id": "6a26c528539050c9e4e43b76",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:35:36.838Z"
+    },
+    {
+      "_id": "6a26c54858e8b39148377e59",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:36:08.582Z"
+    },
+    {
+      "_id": "6a26c54858e8b39148377e5a",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:36:08.584Z"
+    },
+    {
+      "_id": "6a26c56874d681c5f5e93c38",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:36:40.341Z"
+    },
+    {
+      "_id": "6a26c56874d681c5f5e93c39",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:36:40.343Z"
+    },
+    {
+      "_id": "6a26c5887eded4e21a0faf54",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:37:12.120Z"
+    },
+    {
+      "_id": "6a26c5887eded4e21a0faf55",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:37:12.121Z"
+    },
+    {
+      "_id": "6a26c5a7111cede844e3f9d1",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:37:43.879Z"
+    },
+    {
+      "_id": "6a26c5a7111cede844e3f9d2",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:37:43.883Z"
+    },
+    {
+      "_id": "6a26c5c7cf6eae0144c186da",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:38:15.639Z"
+    },
+    {
+      "_id": "6a26c5c7cf6eae0144c186db",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:38:15.642Z"
+    },
+    {
+      "_id": "6a26c5e7c164aef447a4f679",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:38:47.418Z"
+    },
+    {
+      "_id": "6a26c5e7c164aef447a4f67a",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:38:47.421Z"
+    },
+    {
+      "_id": "6a26c607404901750701b271",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:39:19.196Z"
+    },
+    {
+      "_id": "6a26c607404901750701b272",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:39:19.197Z"
+    },
+    {
+      "_id": "6a26c626dc35c16f3ab665f9",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:39:50.963Z"
+    },
+    {
+      "_id": "6a26c626dc35c16f3ab665fa",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:39:50.964Z"
+    },
+    {
+      "_id": "6a26c6461710d8540dd64731",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:40:22.701Z"
+    },
+    {
+      "_id": "6a26c6461710d8540dd64732",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:40:22.703Z"
+    },
+    {
+      "_id": "6a26c666ab5fcfddcb836ea2",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:40:54.813Z"
+    },
+    {
+      "_id": "6a26c666ab5fcfddcb836ea3",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:40:54.815Z"
+    },
+    {
+      "_id": "6a26c6861b34661aa4b910a4",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:41:26.583Z"
+    },
+    {
+      "_id": "6a26c6861b34661aa4b910a5",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:41:26.584Z"
+    },
+    {
+      "_id": "6a26c6a6f3ea82c102f4e4a3",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:41:58.322Z"
+    },
+    {
+      "_id": "6a26c6a6f3ea82c102f4e4a4",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:41:58.325Z"
+    },
+    {
+      "_id": "6a26c6c6e8e6715602e6c8a2",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:42:30.096Z"
+    },
+    {
+      "_id": "6a26c6c6e8e6715602e6c8a3",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:42:30.097Z"
+    },
+    {
+      "_id": "6a26c6e52f5d263a7722e4c3",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:43:01.871Z"
+    },
+    {
+      "_id": "6a26c6e52f5d263a7722e4c4",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:43:01.873Z"
+    },
+    {
+      "_id": "6a26c7056c2c540ce40df83e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:43:33.611Z"
+    },
+    {
+      "_id": "6a26c7056c2c540ce40df83f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:43:33.613Z"
+    },
+    {
+      "_id": "6a26c7255c68d0250828095b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:44:05.360Z"
+    },
+    {
+      "_id": "6a26c7255c68d0250828095c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:44:05.362Z"
+    },
+    {
+      "_id": "6a26c745c9ed0983274931e7",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:44:37.157Z"
+    },
+    {
+      "_id": "6a26c745c9ed0983274931e8",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:44:37.159Z"
+    },
+    {
+      "_id": "6a26c7643d432bcd2a02b046",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:45:08.908Z"
+    },
+    {
+      "_id": "6a26c7643d432bcd2a02b047",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:45:08.909Z"
+    },
+    {
+      "_id": "6a26c784c28829200f0e9232",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:45:40.666Z"
+    },
+    {
+      "_id": "6a26c784c28829200f0e9233",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:45:40.667Z"
+    },
+    {
+      "_id": "6a26c7a41306052f23dcc46d",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:46:12.412Z"
+    },
+    {
+      "_id": "6a26c7a41306052f23dcc46e",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:46:12.414Z"
+    },
+    {
+      "_id": "6a26c7c4dc3b2156d6365ec4",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:46:44.164Z"
+    },
+    {
+      "_id": "6a26c7c4dc3b2156d6365ec5",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:46:44.166Z"
+    },
+    {
+      "_id": "6a26c7e386586de4f4c7381b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:47:15.913Z"
+    },
+    {
+      "_id": "6a26c7e386586de4f4c7381c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:47:15.915Z"
+    },
+    {
+      "_id": "6a26c803db37c87b6c8f83dd",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:47:47.678Z"
+    },
+    {
+      "_id": "6a26c803db37c87b6c8f83de",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:47:47.680Z"
+    },
+    {
+      "_id": "6a26c823cc87078e233285db",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:48:19.421Z"
+    },
+    {
+      "_id": "6a26c823cc87078e233285dc",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:48:19.422Z"
+    },
+    {
+      "_id": "6a26c84338cdbd4e80bac3ae",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:48:51.148Z"
+    },
+    {
+      "_id": "6a26c84338cdbd4e80bac3af",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:48:51.150Z"
+    },
+    {
+      "_id": "6a26c862ff399921e4e0ab0b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:49:22.898Z"
+    },
+    {
+      "_id": "6a26c862ff399921e4e0ab0c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:49:22.900Z"
+    },
+    {
+      "_id": "6a26c8827dc21f461ff3c74b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:49:54.677Z"
+    },
+    {
+      "_id": "6a26c8827dc21f461ff3c74c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:49:54.679Z"
+    },
+    {
+      "_id": "6a26c8a207816488cdb5e03f",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:50:26.460Z"
+    },
+    {
+      "_id": "6a26c8a207816488cdb5e040",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:50:26.462Z"
+    },
+    {
+      "_id": "6a26c8c2a2a2e28561cd13db",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:50:58.200Z"
+    },
+    {
+      "_id": "6a26c8c2a2a2e28561cd13dc",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:50:58.201Z"
+    },
+    {
+      "_id": "6a26c8e2ef25844e46e5e8e3",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:51:30.005Z"
+    },
+    {
+      "_id": "6a26c8e2ef25844e46e5e8e4",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:51:30.007Z"
+    },
+    {
+      "_id": "6a26c901023323fb2c9922c8",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:52:01.760Z"
+    },
+    {
+      "_id": "6a26c901023323fb2c9922c9",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:52:01.762Z"
+    },
+    {
+      "_id": "6a26c921d3ddcf1b1ad9982f",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:52:33.507Z"
+    },
+    {
+      "_id": "6a26c921d3ddcf1b1ad99830",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:52:33.521Z"
+    },
+    {
+      "_id": "6a26c941c7168b96708194a3",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:53:05.256Z"
+    },
+    {
+      "_id": "6a26c941c7168b96708194a4",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:53:05.258Z"
+    },
+    {
+      "_id": "6a26c9616d68d912b697e1e0",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:53:37.004Z"
+    },
+    {
+      "_id": "6a26c9616d68d912b697e1e1",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:53:37.006Z"
+    },
+    {
+      "_id": "6a26c9809d7c2b8551395a65",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:54:08.762Z"
+    },
+    {
+      "_id": "6a26c9809d7c2b8551395a66",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:54:08.764Z"
+    },
+    {
+      "_id": "6a26c9a0033786024b35c9da",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:54:40.511Z"
+    },
+    {
+      "_id": "6a26c9a0033786024b35c9db",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:54:40.513Z"
+    },
+    {
+      "_id": "6a26c9c02353d1b6af0cda52",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:55:12.258Z"
+    },
+    {
+      "_id": "6a26c9c02353d1b6af0cda53",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:55:12.260Z"
+    },
+    {
+      "_id": "6a26c9e02c731ffb95a90c02",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:55:44.024Z"
+    },
+    {
+      "_id": "6a26c9e02c731ffb95a90c03",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:55:44.026Z"
+    },
+    {
+      "_id": "6a26c9ffad347672f1f50d28",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:56:15.765Z"
+    },
+    {
+      "_id": "6a26c9ffad347672f1f50d29",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:56:15.767Z"
+    },
+    {
+      "_id": "6a26ca1f9dfb4ef9b9d40c5c",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:56:47.541Z"
+    },
+    {
+      "_id": "6a26ca1f9dfb4ef9b9d40c5d",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:56:47.543Z"
+    },
+    {
+      "_id": "6a26ca3fd9d8d52909d003ab",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:57:19.290Z"
+    },
+    {
+      "_id": "6a26ca3fd9d8d52909d003ac",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:57:19.292Z"
+    },
+    {
+      "_id": "6a26ca5f9c999a41ff066816",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:57:51.040Z"
+    },
+    {
+      "_id": "6a26ca5f9c999a41ff066817",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:57:51.041Z"
+    },
+    {
+      "_id": "6a26ca7ec28721be183c9bf5",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:58:22.807Z"
+    },
+    {
+      "_id": "6a26ca7ec28721be183c9bf6",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:58:22.808Z"
+    },
+    {
+      "_id": "6a26ca9ec2b585f5156442df",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:58:54.587Z"
+    },
+    {
+      "_id": "6a26ca9ec2b585f5156442e0",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:58:54.588Z"
+    },
+    {
+      "_id": "6a26cabe6452e72db8ea2bb1",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:59:26.778Z"
+    },
+    {
+      "_id": "6a26cabe6452e72db8ea2bb2",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:59:26.781Z"
+    },
+    {
+      "_id": "6a26cadeb9114e6170c69a09",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:59:58.559Z"
+    },
+    {
+      "_id": "6a26cadeb9114e6170c69a0a",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T13:59:58.561Z"
+    },
+    {
+      "_id": "6a26cafe0aa9a3ee7fdbe794",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:00:30.311Z"
+    },
+    {
+      "_id": "6a26cafe0aa9a3ee7fdbe795",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:00:30.313Z"
+    },
+    {
+      "_id": "6a26cb1e2b9f899ba9071229",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:01:02.054Z"
+    },
+    {
+      "_id": "6a26cb1e2b9f899ba907122a",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:01:02.056Z"
+    },
+    {
+      "_id": "6a26cb3d7a43ab4a2c8c969f",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:01:33.813Z"
+    },
+    {
+      "_id": "6a26cb3d7a43ab4a2c8c96a0",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:01:33.815Z"
+    },
+    {
+      "_id": "6a26cb5d8dbd2958f1605a4e",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:02:05.596Z"
+    },
+    {
+      "_id": "6a26cb5d8dbd2958f1605a4f",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:02:05.598Z"
+    },
+    {
+      "_id": "6a26cb7d7846eea2888f31a1",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:02:37.381Z"
+    },
+    {
+      "_id": "6a26cb7d7846eea2888f31a2",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:02:37.383Z"
+    },
+    {
+      "_id": "6a26cb9d0485a534bebb0367",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:03:09.144Z"
+    },
+    {
+      "_id": "6a26cb9d0485a534bebb0368",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:03:09.146Z"
+    },
+    {
+      "_id": "6a26cbbcd9a1bdc5c6dce9ad",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:03:40.910Z"
+    },
+    {
+      "_id": "6a26cbbcd9a1bdc5c6dce9ae",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:03:40.912Z"
+    },
+    {
+      "_id": "6a26cbdc709f9c1f497f8e7c",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:04:12.658Z"
+    },
+    {
+      "_id": "6a26cbdc709f9c1f497f8e7d",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:04:12.660Z"
+    },
+    {
+      "_id": "6a26cbfc34b007e070705364",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:04:44.394Z"
+    },
+    {
+      "_id": "6a26cbfc34b007e070705365",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:04:44.395Z"
+    },
+    {
+      "_id": "6a26cc1cd17bc9c3b38fcabc",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:05:16.164Z"
+    },
+    {
+      "_id": "6a26cc1cd17bc9c3b38fcabd",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:05:16.166Z"
+    },
+    {
+      "_id": "6a26cc3b1144420777a60875",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:05:47.940Z"
+    },
+    {
+      "_id": "6a26cc3b1144420777a60876",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:05:47.942Z"
+    },
+    {
+      "_id": "6a26cc5be5ac94075ed740bd",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:06:19.725Z"
+    },
+    {
+      "_id": "6a26cc5be5ac94075ed740be",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:06:19.728Z"
+    },
+    {
+      "_id": "6a26cc7dad80fed580c8072c",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:06:53.031Z"
+    },
+    {
+      "_id": "6a26cc7dad80fed580c8072d",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:06:53.034Z"
+    },
+    {
+      "_id": "6a26cc9c1bca62103f14df75",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:07:24.936Z"
+    },
+    {
+      "_id": "6a26cc9c1bca62103f14df76",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:07:24.939Z"
+    },
+    {
+      "_id": "6a26ccbcbd9c1ad888ecdb7d",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:07:56.771Z"
+    },
+    {
+      "_id": "6a26ccbcbd9c1ad888ecdb7e",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:07:56.773Z"
+    },
+    {
+      "_id": "6a26ccdc44981b29431f065a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:08:28.498Z"
+    },
+    {
+      "_id": "6a26ccdc44981b29431f065b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:08:28.499Z"
+    },
+    {
+      "_id": "6a26ccfcfdca45e3206b7793",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:09:00.277Z"
+    },
+    {
+      "_id": "6a26ccfcfdca45e3206b7794",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:09:00.279Z"
+    },
+    {
+      "_id": "6a26cd1ce78738d44745228a",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:09:32.080Z"
+    },
+    {
+      "_id": "6a26cd1ce78738d44745228b",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:09:32.083Z"
+    },
+    {
+      "_id": "6a26cd3b62086c425d89813b",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:10:03.810Z"
+    },
+    {
+      "_id": "6a26cd3b62086c425d89813c",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:10:03.812Z"
+    },
+    {
+      "_id": "6a26cd5baafbf4b03ef9cdda",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:10:35.647Z"
+    },
+    {
+      "_id": "6a26cd5baafbf4b03ef9cddb",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:10:35.650Z"
+    },
+    {
+      "_id": "6a26cd7ba46e41d314865405",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:11:07.417Z"
+    },
+    {
+      "_id": "6a26cd7ba46e41d314865406",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:11:07.420Z"
+    },
+    {
+      "_id": "6a26cd9bf26770e5daf22b37",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:11:39.330Z"
+    },
+    {
+      "_id": "6a26cd9bf26770e5daf22b38",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:11:39.332Z"
+    },
+    {
+      "_id": "6a26cdbcf1d5b5c710c0cc93",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:12:12.857Z"
+    },
+    {
+      "_id": "6a26cdbcf1d5b5c710c0cc94",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:12:12.859Z"
+    },
+    {
+      "_id": "6a26cddcc79a8ee8089c7925",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:12:44.926Z"
+    },
+    {
+      "_id": "6a26cddcc79a8ee8089c7926",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:12:44.928Z"
+    },
+    {
+      "_id": "6a26cdfc62cf52a0a1ae295c",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:13:16.826Z"
+    },
+    {
+      "_id": "6a26cdfc62cf52a0a1ae295d",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:13:16.828Z"
+    },
+    {
+      "_id": "6a26ce1c1ecd05b9bc1e1f46",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:13:48.646Z"
+    },
+    {
+      "_id": "6a26ce1c1ecd05b9bc1e1f47",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:13:48.648Z"
+    },
+    {
+      "_id": "6a26ce3c0a01364ecfa2bb34",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:14:20.640Z"
+    },
+    {
+      "_id": "6a26ce3c0a01364ecfa2bb35",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:14:20.644Z"
+    },
+    {
+      "_id": "6a26ce5c23ecf19bcc16f8bd",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:14:52.650Z"
+    },
+    {
+      "_id": "6a26ce5c23ecf19bcc16f8be",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:14:52.654Z"
+    },
+    {
+      "_id": "6a26ce7c126571b597325d00",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:15:24.587Z"
+    },
+    {
+      "_id": "6a26ce7c126571b597325d01",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:15:24.590Z"
+    },
+    {
+      "_id": "6a26cebb5ce26f947270ff81",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:16:27.793Z"
+    },
+    {
+      "_id": "6a26cebb5ce26f947270ff82",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:16:27.797Z"
+    },
+    {
+      "_id": "6a26cedb716cc3ad3429f754",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:16:59.545Z"
+    },
+    {
+      "_id": "6a26cedb716cc3ad3429f755",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:16:59.547Z"
+    },
+    {
+      "_id": "6a26cefbd5ff074b0b2e74b4",
+      "code": "ALARM 001",
+      "title": "High pressure loss",
+      "description": "Sand filter differential pressure has exceeded 0.5 bar (Current: 0.65 bar).",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:17:31.406Z"
+    },
+    {
+      "_id": "6a26cefbd5ff074b0b2e74b5",
+      "code": "ALARM 002",
+      "title": "Filter clogging",
+      "description": "Sand filter bed is clogged (Clogging Index: 100%). Backwash cycle is required.",
+      "severity": "Critical",
+      "status": "Active",
+      "activeAt": "2026-06-08T14:17:31.409Z"
+    }
+  ]
+}

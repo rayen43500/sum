@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-panel-light text-slate-800 dark:bg-panel-dark dark:text-slate-100 transition-colors duration-300 overflow-x-hidden;
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* SCADA Styled Components */
+.scada-panel {
+  @apply bg-panel-cardLight dark:bg-panel-cardDark border border-slate-200 dark:border-slate-800 rounded-xl shadow-lg shadow-slate-100 dark:shadow-none p-5 transition-all duration-300;
+}
+
+.scada-panel-interactive {
+  @apply scada-panel hover:border-water-500 dark:hover:border-cyan-500 hover:shadow-water-100 dark:hover:shadow-none cursor-pointer;
+}
+
+.scada-page-header {
+  @apply bg-gradient-to-r from-water-600 to-water-500 dark:from-slate-900 dark:to-slate-900 border border-water-600/30 dark:border-slate-800 p-6 rounded-2xl shadow-xl shadow-water-500/15 dark:shadow-slate-950/20 transition-colors duration-300;
+}
+
+.scada-page-header h2 {
+  @apply text-white;
+}
+
+.scada-page-header p {
+  @apply text-water-100 dark:text-slate-400;
+}
+
+.scada-button-primary {
+  @apply bg-gradient-to-r from-water-600 to-water-500 hover:from-water-600 hover:to-water-600 text-white font-medium px-4 py-2 rounded-lg transition-all shadow-md shadow-water-200 dark:shadow-none disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.scada-button-secondary {
+  @apply bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium px-4 py-2 rounded-lg transition-all;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-600;
+}
+
+/* Grid scanning effect */
+.grid-glow {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+}
+.dark .grid-glow {
+  background-image: 
+    linear-gradient(to right, rgba(30, 41, 59, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 41, 59, 0.4) 1px, transparent 1px);
+}
